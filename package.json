@@ -1,0 +1,29 @@
+{
+  "name": "investment-calculator",
+  "version": "1.0.0",
+  "description": "Free compound interest investment calculator with monthly contributions, year-by-year projections, and ROI analysis.",
+  "main": "src/calculator.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "compound-interest",
+    "calculator",
+    "investment",
+    "savings",
+    "future-value",
+    "financial-planning",
+    "dollar-cost-averaging",
+    "roi"
+  ],
+  "author": "BullRun Forever",
+  "license": "MIT",
+  "homepage": "https://tools.bullrunforever.com/investment-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Bullrun-Forever/investment-calculator"
+  }
+}
